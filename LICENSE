@@ -1,0 +1,36 @@
+NoteLocal Binary Distribution License
+Copyright (c) 2026 kychitoge. All rights reserved.
+
+1. Scope and Ownership
+NoteLocal (the "Software"), including its compiled Android APK packages, icons,
+and accompanying documentation distributed through this repository, is proprietary
+software owned by the copyright holder. The source code of the Software is not
+open-source and is not licensed under any open-source license.
+
+2. Permitted Use
+You are granted a non-exclusive, non-transferable, royalty-free license to
+download, install, and use official, unmodified binary releases of the Software
+for personal or internal non-commercial purposes on devices you own or control.
+
+3. Restrictions
+You may NOT:
+- Decompile, reverse engineer, disassemble, or attempt to derive the source
+  code of the Software, except to the extent expressly permitted by applicable law;
+- Modify, patch, repackage, or redistribute modified versions of the Software;
+- Sell, rent, lease, sublicense, or commercially redistribute the Software
+  without prior written permission from the copyright holder;
+- Remove or alter any copyright, trademark, or attribution notices.
+
+4. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF OR INABILITY TO USE THE SOFTWARE, INCLUDING DATA LOSS. USERS
+ARE RESPONSIBLE FOR MAINTAINING THEIR OWN OFFLINE BACKUPS.
+
+---
+Tóm tắt tiếng Việt (chỉ mang tính tham khảo; bản tiếng Anh ở trên có hiệu lực pháp lý):
+- NoteLocal là phần mềm mã nguồn đóng; mã nguồn không được công khai hay cấp phép mã nguồn mở.
+- Bạn được quyền tải, cài đặt và sử dụng miễn phí các bản cài đặt (.apk) chính thức nguyên vẹn cho nhu cầu cá nhân.
+- Không được phép dịch ngược, chỉnh sửa, đóng gói lại, bán hoặc phân phối lại các bản sửa đổi khi chưa có sự đồng ý bằng văn bản của tác giả.
